@@ -1,5 +1,5 @@
 # PDI
-** FGA0014 - Processamento Digital de Imagens (PDI)**
+**FGA0014 - Processamento Digital de Imagens (PDI)**
 <br />
 
 *Disciplina Optativa de Graduação em Engenharia Eletrônica da Universidade de Brasília - UnB*
