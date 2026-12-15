@@ -1,5 +1,7 @@
+![UnB | FCTE | Engenharia Eletrônica](https://github.com/chaffim/unb/blob/main/logotipos/logoEngenhariaEletronicaFCTEkfg100px.png?raw=true)
+
 # PDI
-**FGA0014 - Processamento Digital de Imagens (PDI)**
+**FGA0014 - Processamento Digital de Imagens ([PDI](https://github.com/chaffim/PDI))**
 <br />
 
 *Disciplina Optativa de Graduação em Engenharia Eletrônica da Universidade de Brasília - UnB*
